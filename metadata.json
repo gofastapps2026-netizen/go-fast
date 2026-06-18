@@ -1,0 +1,11 @@
+{
+  "name": "GO FAST",
+  "description": "A modern ride booking app with user, driver, and admin dashboard workflows.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
